@@ -1,5 +1,5 @@
 
-import { Product, UsedItem, MyClosetItem } from './types';
+import { Product, UsedItem, MyClosetItem } from './types.ts';
 
 export const MOCK_PRODUCTS: Product[] = [
   {

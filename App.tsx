@@ -1,14 +1,14 @@
 
 import React, { useState, useEffect } from 'react';
-import { View, Product, CartItem } from './types';
-import { MOCK_PRODUCTS } from './constants';
-import { Header } from './components/Header';
-import { BottomNav } from './components/BottomNav';
-import { ProductCard } from './components/ProductCard';
-import { ProductDetail } from './components/ProductDetail';
-import { ClosetSection } from './components/ClosetSection';
-import { CartSection } from './components/CartSection';
-import { getSmartSearchRecommendations } from './services/geminiService';
+import { View, Product, CartItem } from './types.ts';
+import { MOCK_PRODUCTS } from './constants.ts';
+import { Header } from './components/Header.tsx';
+import { BottomNav } from './components/BottomNav.tsx';
+import { ProductCard } from './components/ProductCard.tsx';
+import { ProductDetail } from './components/ProductDetail.tsx';
+import { ClosetSection } from './components/ClosetSection.tsx';
+import { CartSection } from './components/CartSection.tsx';
+import { getSmartSearchRecommendations } from './services/geminiService.ts';
 
 const App: React.FC = () => {
   const [currentView, setCurrentView] = useState<View>(View.HOME);

@@ -1,8 +1,8 @@
 
 import React, { useState, useEffect } from 'react';
-import { Product, UsedItem } from '../types';
-import { MOCK_USED_ITEMS } from '../constants';
-import { getPriceComparisonAnalysis } from '../services/geminiService';
+import { Product, UsedItem } from '../types.ts';
+import { MOCK_USED_ITEMS } from '../constants.ts';
+import { getPriceComparisonAnalysis } from '../services/geminiService.ts';
 
 interface ProductDetailProps {
   product: Product;

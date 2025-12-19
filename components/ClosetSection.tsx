@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { MOCK_MY_CLOSET } from '../constants';
+import { MOCK_MY_CLOSET } from '../constants.ts';
 
 export const ClosetSection: React.FC = () => {
   return (
